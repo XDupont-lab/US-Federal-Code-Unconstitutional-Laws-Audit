@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "release": "1.0.0",
+  "files": [
+    {
+      "file": "b6_crs_federal_172_cases.csv",
+      "bytes": 78332,
+      "sha256": "64b3b23b38b87d36d17b969b5c79eaaba28a88e40592aad5a444612f087ae920"
+    },
+    {
+      "file": "b6_crs_operational_missing_olrc_note.csv",
+      "bytes": 16028,
+      "sha256": "2889fd14fbe9e25c6f2750977e910e027b46607f03af6b9154f4c0d238864916"
+    },
+    {
+      "file": "b6_exact_subsection_ecfr_hits.csv",
+      "bytes": 6594,
+      "sha256": "0d4c95a24259b953e4eaaab7063b4ed7013daddf358d099f8e26d34f0de2d4e7"
+    },
+    {
+      "file": "b6_olrc_annotation_lag.csv",
+      "bytes": 9760,
+      "sha256": "246f59830554d39638c54a0ca4fc469b81849d1b8305d81f315ab29efac9ff2b"
+    },
+    {
+      "file": "b6_reconciled_usc_matrix.csv",
+      "bytes": 64469,
+      "sha256": "2946a692a5c594e580261e82ae9e7ab49dec89ce576022b5ddc47c4ecb85e9d5"
+    },
+    {
+      "file": "b6_scdb_acts_of_congress_unconstitutional.csv",
+      "bytes": 24820,
+      "sha256": "acb2d1848330e508f99b292b337d2c5c2eb809f0ce85fe7e7e64d993f8939471"
+    },
+    {
+      "file": "b6_summary.json",
+      "bytes": 9973,
+      "sha256": "5e8e06bdedb47e16a5a5b64c6fe839622e72cc84b9ae7d20b0eef5850558a904"
+    }
+  ]
+}

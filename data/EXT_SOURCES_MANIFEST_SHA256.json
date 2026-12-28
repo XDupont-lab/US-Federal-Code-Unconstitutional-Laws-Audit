@@ -1,0 +1,27 @@
+{
+  "file_count": 3,
+  "total_bytes": 1952425,
+  "files": [
+    {
+      "local_name": "crs_unconstitutional_laws.csv",
+      "url": "https://constitution.congress.gov/resources/unconstitutional-laws/",
+      "source": "Library of Congress / CRS (public domain, 17 U.S.C. 105)",
+      "bytes": 410842,
+      "sha256": "df6120ce971e7cff34f56943124b0c66eae640fd845fa66e3136a1c6990677ff"
+    },
+    {
+      "local_name": "SCDB_2026_01_caseCentered_Citation.csv.zip",
+      "url": "http://scdb.wustl.edu/_brickFiles/2026_01/SCDB_2026_01_caseCentered_Citation.csv.zip",
+      "source": "Washington University Law SCDB 2026_01",
+      "bytes": 714240,
+      "sha256": "4d8f34d56363f8c140917bb556c530ee120aaaed6ed564a27866c0e5155e73f7"
+    },
+    {
+      "local_name": "SCDB_2026_01_caseCentered_LegalProvision.csv.zip",
+      "url": "http://scdb.wustl.edu/_brickFiles/2026_01/SCDB_2026_01_caseCentered_LegalProvision.csv.zip",
+      "source": "Washington University Law SCDB 2026_01",
+      "bytes": 827343,
+      "sha256": "bb3186d77e5d1d23b44fbee970cee0225fe4af0251bf677162600253d0ad6c39"
+    }
+  ]
+}

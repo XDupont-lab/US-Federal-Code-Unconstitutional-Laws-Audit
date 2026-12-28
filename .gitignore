@@ -1,0 +1,7 @@
+data/raw/
+data/ext_raw/
+intermediate/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

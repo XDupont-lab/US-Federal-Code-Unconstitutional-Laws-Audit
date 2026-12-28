@@ -1,0 +1,37 @@
+{
+  "title": "US Federal Judicial Holdings & Statutory Cross-Reference Audit (Batch 6)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "description": "Deterministic, PYTHONHASHSEED-invariant triple-source audit reconciling the Library of Congress / CRS Table of Laws Held Unconstitutional (986 rows, 172 Federal; 128 unique U.S.C. sections after 17 range/typo/list-continuation fixes), OLRC USLM release 119-154 constitutionality notes (61 notes/sections, generated 2026-09-09T11:00:02), and Washington University Law SCDB 2026_01 (9,409 cases, 126 declarationUncon == 2) across all 49 active eCFR titles (current through 2026-12-22). Union: 149 unique U.S.C. sections (88 CRS-only, 40 both, 21 OLRC-only). Across 98 operational sections: 7 whole_section (0 eCFR AUTH, 0 body, 5 U.S.C. refs), 89 severable_holding (60 AUTH, 308 body, 1,082 U.S.C. refs), and 2 isolated crs_suspect_attribution rows (8:1101 Schneider v. Rusk over-citation, 45:701 RLEA v. Gibbons mismatch; 61 AUTH, 121 body, 497 U.S.C. refs). Neutral OLRC editorial-note presence table (39 rows) includes exact SCDB decision-date lags (e.g., 28:1930(a)(6)(B) Siegel v. Fitzgerald: 1,556 days to 119-154 / 1,666 days to 2026-12-28; 15:41 Trump v. Slaughter: 72 / 182 days). Isolates 18 exact-subsection eCFR hits incl. 6 active 11 CFR citations to 52 U.S.C. 30116(d) (NRSC v. FEC, June 30, 2026). Triaged via 4-engine adversarial LLM audit with 7 passing positive/negative/decoy controls.",
+  "creators": [
+    {
+      "name": "Dupont, Xander",
+      "orcid": "https://orcid.org/0009-0007-6708-5642"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "U.S. Code",
+    "eCFR",
+    "unconstitutional statutes",
+    "CRS",
+    "OLRC",
+    "SCDB",
+    "severability",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25702980",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25701965",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

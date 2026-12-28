@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical outputs, please cite this package as below."
+title: "US Federal Judicial Holdings & Statutory Cross-Reference Audit (Batch 6)"
+type: software
+authors:
+  - family-names: "Dupont"
+    given-names: "Xander"
+    orcid: "https://orcid.org/0009-0007-6708-5642"
+date-released: "2026-12-28"
+version: "1.0.0"
+repository-code: "https://github.com/XDupont-lab/US-Federal-Code-Unconstitutional-Laws-Audit"
+license: "MIT"
+keywords:
+  - us-code
+  - ecfr
+  - unconstitutional-statutes
+  - supreme-court
+  - crs
+  - olrc
+  - scdb
+  - severability
+  - reproducibility
+abstract: "A deterministic, PYTHONHASHSEED-invariant triple-source reconciliation of the CRS Table of Laws Held Unconstitutional (172 Federal rows), OLRC USLM constitutionality notes (release 119-154, generated 2026-09-09), and SCDB 2026_01 (126 declarationUncon == 2 cases) mapped onto all 49 active eCFR titles (current through 2026-12-22), separating whole-section facial strikes from severable holdings and CRS attribution anomalies, tracking neutral OLRC note presence with exact elapsed days, and isolating 18 exact-subsection eCFR hits."
