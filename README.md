@@ -1,10 +1,12 @@
 # US Federal Judicial Holdings & Statutory Cross-Reference Audit (Batch 6)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703781.svg)](https://doi.org/10.5281/zenodo.25703781)
+
 *Repository slug:* `US-Federal-Code-Unconstitutional-Laws-Audit`
 
 > Deterministic, `PYTHONHASHSEED`-invariant three-source reconciliation of Supreme Court constitutional holdings, statutory scope/codification, and editorial annotations across the Library of Congress / CRS *Table of Laws Held Unconstitutional* (`1798–2026`), OLRC USLM `<note topic="constitutionality">` elements (release `119-154`, generated `2026-09-09T11:00:02`), and Washington University Law SCDB `2026_01`, mapped onto active U.S. Code and all 49 active eCFR titles (`227,294` sections, current through `2026-12-22`).
 
-*Release status:* `v1.0.0` packaged locally for review (not yet pushed to GitHub or Zenodo). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and SHA-256-verified raw USLM/eCFR snapshots plus `intermediate/usc_index_v2.sqlite` from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
+*Release status:* `v1.0.0` published on GitHub and archived on Zenodo ([`10.5281/zenodo.25703781`](https://doi.org/10.5281/zenodo.25703781); concept DOI `10.5281/zenodo.25703780`). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and SHA-256-verified raw USLM/eCFR snapshots plus `intermediate/usc_index_v2.sqlite` from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
 
 ## What This Audit Actually Finds
 
